@@ -1,0 +1,13 @@
+{
+  "name": "Alex Dev",
+  "title": "Computer Science Lecturer & PhD Aspirant",
+  "tagline": "Exploring the intersection of AI and Software Engineering.",
+  "about": "I am a passionate Computer Science lecturer with a strong foundation in software engineering and artificial intelligence. Currently seeking PhD opportunities to further my research in agentic AI systems. I love teaching complex concepts and building tools that empower developers.",
+  "email": "alex.dev@example.com",
+  "social": {
+    "github": "https://github.com",
+    "linkedin": "https://linkedin.com",
+    "scholar": "https://scholar.google.com"
+  },
+  "avatar": "https://ui-avatars.com/api/?name=Alex+Dev&background=0D8ABC&color=fff&size=256"
+}

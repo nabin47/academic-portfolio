@@ -1,0 +1,23 @@
+[
+    {
+        "title": "Optimizing Neural Networks for Edge Devices",
+        "authors": [
+            "Alex Dev",
+            "Jane Doe"
+        ],
+        "venue": "International Conference on AI (ICAI)",
+        "year": 2024,
+        "link": "#",
+        "description": "A study on pruning techniques to reduce model size without significant accuracy loss."
+    },
+    {
+        "title": "A Survey of Agentic Workflows in Software Development",
+        "authors": [
+            "Alex Dev"
+        ],
+        "venue": "Journal of Software Engineering",
+        "year": 2023,
+        "link": "#",
+        "description": "Comprehensive review of current state-of-the-art AI agents in coding tasks."
+    }
+]

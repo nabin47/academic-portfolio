@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Portfolio</title>
+    <meta name="description" content="Academic Portfolio of a CS Lecturer and PhD Aspirant">
+
+    <!-- Pico.css -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Fonts (Lato as per reference) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="layout-wrapper">
+
+        <!-- Sidebar -->
+        <aside id="sidebar">
+            <div class="sidebar-content">
+                <div class="profile-header">
+                    <img src="" alt="Profile Photo" id="profile-image">
+                    <hgroup>
+                        <h2 id="profile-name">Loading...</h2>
+                        <p id="profile-title">Please wait...</p>
+                    </hgroup>
+                    <div id="social-links">
+                        <!-- Social links injected here -->
+                    </div>
+                </div>
+
+                <nav>
+                    <ul>
+                        <li><a href="#about" class="secondary">About</a></li>
+                        <li><a href="#research" class="secondary">Publications</a></li>
+                        <li><a href="#teaching" class="secondary">Teaching</a></li>
+                        <li><a href="#contact" class="secondary">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="sidebar-footer">
+                    <a href="#" role="button" class="outline contrast" id="cv-link" style="width: 100%;">Download CV</a>
+                    <small style="display: block; margin-top: 1rem; color: var(--pico-muted-color);">© <span
+                            id="footer-year"></span></small>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main id="content" class="container">
+
+            <!-- About Section -->
+            <section id="about">
+                <h3>About Me</h3>
+                <p id="profile-about"></p>
+                <p id="profile-tagline" style="font-style: italic; color: var(--pico-muted-color);"></p>
+            </section>
+
+            <hr>
+
+            <!-- Research Section -->
+            <section id="research">
+                <h3>Research & Publications</h3>
+                <div id="publications-list">
+                    <article aria-busy="true"></article>
+                </div>
+            </section>
+
+            <hr>
+
+            <!-- Teaching Section -->
+            <section id="teaching">
+                <h3>Teaching & Experience</h3>
+                <div id="experience-list">
+                    <article aria-busy="true"></article>
+                </div>
+            </section>
+
+            <hr>
+
+            <!-- Contact Section -->
+            <section id="contact">
+                <h3>Contact</h3>
+                <p>Feel free to reach out for collaborations or PhD opportunities.</p>
+                <p><strong>Email:</strong> <a href="" id="contact-email">...</a></p>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- App Logic -->
+    <script src="js/app.js"></script>
+</body>
+
+</html>
